@@ -1,0 +1,1 @@
+open('/output/entry.txt','w').write("Restart required in 10 minutes: yes, I know your client call starts in 9, the slides are unsaved, and all this update does is move Settings somewhere you'll never find it again.")
